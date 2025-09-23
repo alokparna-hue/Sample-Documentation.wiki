@@ -1,4 +1,10 @@
-# Heading 1
+# Table of Contents
+
+1. [Introduction](#heading-1)
+2. [Sample heading to check TOC](#sample-heading-to-check-toc)
+3. [Link to the email ID](#link-to-the-email-id)
+
+# Introduction
 
 Here is my text.
 
@@ -10,9 +16,9 @@ Here is my text.
 
 <img width="750" height="500" alt="image 2" src="https://github.com/user-attachments/assets/ab29885b-2ec0-4ee9-9337-2607351b1007" />
 
-## Heading 2
+## Sample heading to check TOC
 
-### Heading 3
+### Link to the email ID
 
 Welcome to Sample document test wiki!
 
