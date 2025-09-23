@@ -6,6 +6,10 @@ Here is my text.
 --- | --- | --- | ---
 | Delicious but unhealthy | Delicious and healthy | Delicious and partly healthy | Delicious and healthy |
 
+
+
+<img width="750" height="500" alt="image 2" src="https://github.com/user-attachments/assets/ab29885b-2ec0-4ee9-9337-2607351b1007" />
+
 ## Heading 2
 
 ### Heading 3
