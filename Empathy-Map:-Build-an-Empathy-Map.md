@@ -5,7 +5,7 @@ The following instructions outlines the steps to create an empathy map.
 ### Detailed Overview
 Empathy mapping helps understand the current challenges, the pertinent user needs, and what they expect as improvements or solutions. Through empathy maps, writers can empathize with users and gauge the often-unspoken user frustrations and needs. This is particularly helpful in design thinking practices, where solutions are designed for the user personas, that are created based on these empathy map findings.
 ### Example
-A new social media app _'Socialite'_ is launched. However, the app does not seem to fare well with the new generation. Empathy maps can help as they show the exact areas where the users face any challenge or where they expect more from the app.
+A new social media app _'Social Friend'_ is launched. However, the app does not seem to fare well with the new generation. Empathy maps can help as they show the exact areas where the users face any challenge or where they expect more from the app.
 
 ## Task
 ### Summary
