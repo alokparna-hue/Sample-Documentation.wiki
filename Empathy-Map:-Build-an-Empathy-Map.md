@@ -32,9 +32,10 @@ A new social media app _'Social Friend'_ is launched. However, the app does not 
 
 **Build the empathy map**
 
-Create four quadrants for _Say, Think, Feel and Does _
-Trace the interview findings against each quadrant
-**For example**, if user A _says_ that "_Social Friend UI is difficult to understand_", trace this under the quadrant "_Say_"
+* Create four quadrants for _Say, Think, Feel and Does_
+* Trace the interview findings against each quadrant
+_For Example_, if user A _says_ that "_Social Friend UI is difficult to understand_", trace this under the quadrant "_Say_"
+
 The empathy map is ready for your analysis and review. You can share this with the stakeholders, if needed.
 
 ### References
