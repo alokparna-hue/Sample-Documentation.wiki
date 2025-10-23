@@ -1,9 +1,9 @@
 #Table of Contents
 
-1. [Concept: Empathy Map](#concept-empathy-map)
-2. [Summary](#summary)
-3. [Detailed Overview](#detailed-overview)
-4. [Example](#example)
+1. [Prompt Engineering: The Why and How(#prompt-engineering-the-why-and-how)
+2. [What is Prompt Engineering](#what-is-prompt-engineering)
+3. [Why is it relevant](#why-is-it-relevant)
+4. [Examples of Prompting](#example)
 5. [Steps to Build an Empathy Map](#steps-to-build-an-empathy-map)
 6. [References](#references)
 
@@ -12,15 +12,15 @@
 ### What is Prompt Engineering?
 This refers to the practice of creating specific, contextual, and relevant inputs or prompts to derive tailored responses from a large language model (LLM). Well-crafted and detailed prompts help the LLMs deliver equally detailed and accurate responses.
 
-### Why is it relevant?
+### Why is it Relevant?
 Gen AI's capabilities are huge but to reap the benefits, it's integral to ask the right questions in a right format. Prompts help any Gen AI tool understand the what the ask is and navigate through the vast knowledge base and training data to generate a specific answer. Inaccurate, scanty or misaligned prompts often confuse the model and force it to provide vast amount of irrelevant or completely incorrect responses.
 
-### Types of prompts
+### Examples of good and bad prompting
 Empathy mapping helps understand the current challenges, the pertinent user needs, and what they expect as improvements or solutions. Through empathy maps, writers can empathize with users and gauge the often-unspoken user frustrations and needs. This is particularly helpful in design thinking practices, where solutions are designed for the user personas, that are created based on these empathy map findings.
 ### Example
 A new social media app _'Social Friend'_ is launched. However, the app does not seem to fare well with the new generation. Empathy maps can help as they show the exact areas where the users face any challenge or where they expect more from the app.
 
-<img width="600" height="600" alt="Image 1 (2)" src="https://github.com/user-attachments/assets/4efec14f-7f60-4ed2-b49f-fa8b8a394703"/>
+<img width="600" height="600" alt="Image 1 (2)" src=""/>
 
 ### Steps to Build an Empathy Map
 **Interview**
