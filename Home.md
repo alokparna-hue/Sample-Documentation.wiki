@@ -1,1 +1,1 @@
-Welcome to the world of knowledge! Knowledge that's quick, relevant and interesting.
+Welcome to the world of knowledge that's quick, relevant and interesting.
