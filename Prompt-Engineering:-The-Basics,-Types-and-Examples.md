@@ -4,7 +4,7 @@
 2. [What is Prompt Engineering](#what-is-prompt-engineering)
 3. [Why is it relevant](#why-is-it-relevant)
 4. [Prompt Engineering: Examples](#prompt-engineering-examples)
-5. [Bad and Good Prompting](bad-and-good-prompting)
+5. [Bad and Good Prompting](#bad-and-good-prompting)
 5. [Steps to Build an Empathy Map](#steps-to-build-an-empathy-map)
 6. [References](#references)
 
@@ -34,25 +34,6 @@ As opposed to this, a prompt with a context, examples, specific details such as 
 
 <img width="600" height="600" alt="Image 1 (2)" src=""/>
 
-### Steps to Build an Empathy Map
-**Interview**
-
-* Identify the key stakeholders to be interviewed
-* Conduct interviews/share questionnaires with the stakeholders
-**Note:** It is advisable to include descriptive questions with examples. This helps the interviewees think and analyze their own situation before answering. 
-
-**Record the findings**
-
-* Note the interview findings
-* Classify the interview findings/stakeholder answers into clear categories, namely, _Say, Think, Feel and Does_
-
-**Build the empathy map**
-
-* Create four quadrants for _Say, Think, Feel and Does_
-* Trace the interview findings against each quadrant
-_For Example_, if user A _says_ that "_Social Friend UI is difficult to understand_", trace this under the quadrant "_Say_"
-
-The empathy map is ready for your analysis and review. You can share this with the stakeholders, if needed.
 
 ### References
 For further readings on empathy maps, refer to the following.
