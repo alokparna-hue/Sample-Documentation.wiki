@@ -1,1 +1,1 @@
-Welcome to the world of knowledge that's quick, relevant and interesting.
+Welcome to a world that turns everything interesting!
