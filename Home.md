@@ -1,1 +1,1 @@
-Welcome to the Sample-Documentation_Test wiki!
+Welcome to the world of knowledge! Knowledge that's quick, relevant and interesting.
