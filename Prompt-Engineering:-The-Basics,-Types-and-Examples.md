@@ -22,13 +22,13 @@ Let's begin with an example of a scanty prompt and analyse the response generate
 
 "Give me a list of vegetarian restaurants in Bengaluru."
 
-The response is:
+The response is generic, vast and not attuned to the actual needs:
 
+<img width="250" height="500" alt="PE image" src="https://github.com/123-Abcd-rgb/Sample-Documentation_Test/blob/main/PE_image%201.png"/>
 
+As opposed to this, a prompt with a context, examples, specific details such as area, type of cuisine or budget restrictions lead to a streamlined response.
 
-As opposed to this, a prompt with a context, examples, specific details such as area, type of cuisine or budget restrictions lead to a streamlined response from Gemini.
-
-
+<img width="250" height="500" alt="PE image" src="https://github.com/123-Abcd-rgb/Sample-Documentation_Test/blob/main/PE_image%202.png"/>
 
 **Note:** The prompt also specifies the format of the answer (a bulleted list), which further helps in streamlining the response. 
 
@@ -61,8 +61,6 @@ This refers to the method of guiding a Gen AI model by providing a step-by-step 
 Sample prompts- _Prompt 1:_ Alice has 3 pencils and Natasha has 5 pencils. John has 2 pens. If Natasha lends 2 pencils to Alice, how many will Alice have?
 _Prompt 2:_ Now that Alice has 5 pencils, she decides to lend 3 to John. How many pens do John have now?
 _Prompt 3: _ Natasha gives the rest of her pencils to Alice. John gives 1 pen to Natasha. How many pens do Alice have now?
-
-<img width="600" height="600" alt="Image 1 (2)" src=""/>
 
 
 ## Prompt Engineering: Final Thoughts
