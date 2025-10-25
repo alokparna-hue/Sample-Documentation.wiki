@@ -6,7 +6,7 @@
 4. [Prompt Engineering: Examples](#prompt-engineering-examples)
 5. [Bad and Good Prompting](#bad-and-good-prompting)
 5. [Prompt Engineering: The How](#prompt-engineering-the-how)
-6. [Prompt Engineering: The Types of Prompts](prompt-engineering-the-types-of-prompts)
+6. [Prompt Engineering: The Types of Prompts](#prompt-engineering-the-types-of-prompts)
 7. [Prompt Engineering: Final Thoughts](#prompt-engineering-final-thoughts)
 
 ## Prompt Engineering: The Why
