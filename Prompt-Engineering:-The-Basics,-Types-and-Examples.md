@@ -68,3 +68,8 @@ _Prompt 3: _ Natasha gives the rest of her pencils to Alice. John gives 1 pen to
 
 Prompting is an art, the kind that develops and improves with practice. It's a fun exercise and leads to accurate results, when done in the correct way. While details are necessary in the prompts, too much can confuse the model or force it to hallucinate. The key is to strike a balance and reiterate the prompts if needed.
 
+For further reading, refer to the following:
+
+https://platform.openai.com/docs/guides/prompt-engineering/prompt-engineering
+https://claude.ai/public/artifacts/d3981927-4a8c-4e95-bc61-12c64cc10132
+
