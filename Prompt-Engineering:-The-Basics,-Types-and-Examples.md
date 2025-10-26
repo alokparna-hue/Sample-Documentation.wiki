@@ -1,25 +1,11 @@
 #Table of Contents
 
-1. [Summary](#summary)
-2. [Prompt Engineering: The What and Why](#prompt-engineering-the-what-and-why)
-3. [What is Prompt Engineering](#what-is-prompt-engineering)
-4. [Why is it relevant](#why-is-it-relevant)
-5. [Prompt Engineering: Examples](#prompt-engineering-examples)
-6. [Bad and Good Prompting](#bad-and-good-prompting)
-7. [Prompt Engineering: The How](#prompt-engineering-the-how)
-8. [Prompt Engineering: The Types of Prompts](#prompt-engineering-the-types-of-prompts)
-9. [Prompt Engineering: Final Thoughts](#prompt-engineering-final-thoughts)
+4. [Prompt Engineering: Examples](#prompt-engineering-examples)
+5. [Bad and Good Prompting](#bad-and-good-prompting)
+6. [Prompt Engineering: The How](#prompt-engineering-the-how)
+7. [Prompt Engineering: The Types of Prompts](#prompt-engineering-the-types-of-prompts)
+8. [Prompt Engineering: Final Thoughts](#prompt-engineering-final-thoughts)
 
-## Summary
-The following article provides a basic overview of important topics such as the what, why and how of prompt engineering, cites examples from real-time interactions with a Gen AI model, and provides links to further reading materials. The article has been divided into clear sections for ease of reading.
-
-## Prompt Engineering: The What and Why
-
-### What is Prompt Engineering?
-This refers to the practice of creating specific, contextual, and relevant inputs or prompts to derive tailored responses from a large language model (LLM). Well-crafted and detailed prompts help the LLMs deliver equally detailed and accurate responses.
-
-### Why is it Relevant?
-Gen AI's capabilities are huge but to reap the benefits, it's integral to ask the right questions in a right format. Prompts help any Gen AI tool understand the ask and navigate through the vast knowledge base and training data to generate a specific answer. Inaccurate, scanty or misaligned prompts often confuse the model and force it to provide irrelevant or completely incorrect responses.
 
 ## Prompt Engineering: Examples
 ### Bad and Good Prompting
