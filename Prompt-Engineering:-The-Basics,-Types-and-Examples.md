@@ -1,13 +1,17 @@
 #Table of Contents
 
-1. [Prompt Engineering: The What and Why](#prompt-engineering-the-what-and-why)
-2. [What is Prompt Engineering](#what-is-prompt-engineering)
-3. [Why is it relevant](#why-is-it-relevant)
-4. [Prompt Engineering: Examples](#prompt-engineering-examples)
-5. [Bad and Good Prompting](#bad-and-good-prompting)
-5. [Prompt Engineering: The How](#prompt-engineering-the-how)
-6. [Prompt Engineering: The Types of Prompts](#prompt-engineering-the-types-of-prompts)
-7. [Prompt Engineering: Final Thoughts](#prompt-engineering-final-thoughts)
+1. [Summary](#summary)
+2. [Prompt Engineering: The What and Why](#prompt-engineering-the-what-and-why)
+3. [What is Prompt Engineering](#what-is-prompt-engineering)
+4. [Why is it relevant](#why-is-it-relevant)
+5. [Prompt Engineering: Examples](#prompt-engineering-examples)
+6. [Bad and Good Prompting](#bad-and-good-prompting)
+7. [Prompt Engineering: The How](#prompt-engineering-the-how)
+8. [Prompt Engineering: The Types of Prompts](#prompt-engineering-the-types-of-prompts)
+9. [Prompt Engineering: Final Thoughts](#prompt-engineering-final-thoughts)
+
+## Summary
+The following article delves into important topics such as the what, why and how of prompt engineering, cites examples from real-time interactions with a Gen AI model, and provides links to further reading materials. The article has been divided into clear sections for ease of reading.
 
 ## Prompt Engineering: The What and Why
 
