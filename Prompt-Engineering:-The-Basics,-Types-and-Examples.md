@@ -39,7 +39,9 @@ As opposed to this, a prompt with a context, examples, specific details such as 
 
 (_Image representing a detailed prompt and the model's response to it_)
 
-**Note:** The prompt also specifies the format of the answer (a bullet list), which further helps in streamlining the response. 
+| **Note**| 
+--- |
+| The prompt also specifies the format of the answer (a bullet list), which further helps in streamlining the response.|  
 
 ## Prompt Engineering: The How
 
