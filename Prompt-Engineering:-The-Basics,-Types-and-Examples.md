@@ -11,7 +11,7 @@
 9. [Prompt Engineering: Final Thoughts](#prompt-engineering-final-thoughts)
 
 ## Summary
-The following article delves into important topics such as the what, why and how of prompt engineering, cites examples from real-time interactions with a Gen AI model, and provides links to further reading materials. The article has been divided into clear sections for ease of reading.
+The following article provides a basic overview of important topics such as the what, why and how of prompt engineering, cites examples from real-time interactions with a Gen AI model, and provides links to further reading materials. The article has been divided into clear sections for ease of reading.
 
 ## Prompt Engineering: The What and Why
 
