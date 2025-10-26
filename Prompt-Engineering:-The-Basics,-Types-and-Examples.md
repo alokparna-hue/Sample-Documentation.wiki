@@ -19,7 +19,7 @@ The following article provides a basic overview of important topics such as the 
 This refers to the practice of creating specific, contextual, and relevant inputs or prompts to derive tailored responses from a large language model (LLM). Well-crafted and detailed prompts help the LLMs deliver equally detailed and accurate responses.
 
 ### Why is it Relevant?
-Gen AI's capabilities are huge but to reap the benefits, it's integral to ask the right questions in a right format. Prompts help any Gen AI tool understand the what the ask is and navigate through the vast knowledge base and training data to generate a specific answer. Inaccurate, scanty or misaligned prompts often confuse the model and force it to provide irrelevant or completely incorrect responses.
+Gen AI's capabilities are huge but to reap the benefits, it's integral to ask the right questions in a right format. Prompts help any Gen AI tool understand the ask and navigate through the vast knowledge base and training data to generate a specific answer. Inaccurate, scanty or misaligned prompts often confuse the model and force it to provide irrelevant or completely incorrect responses.
 
 ## Prompt Engineering: Examples
 ### Bad and Good Prompting
