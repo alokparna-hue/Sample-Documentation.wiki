@@ -1,10 +1,9 @@
 #Table of Contents
 
-4. [Introduction](#introduction)
-5. [Purpose and scope](#purpose-and-scope)
-6. [Target audience](#target-audience)
-7. [Prompt Engineering: The Types of Prompts](#prompt-engineering-the-types-of-prompts)
-8. [Prompt Engineering: Final Thoughts](#prompt-engineering-final-thoughts)
+1. [Introduction](#introduction)
+2. [Purpose and scope](#purpose-and-scope)
+3. [Target audience](#target-audience)
+4. [What are gen AI workflows?](#what-are-gen-ai-workflows)
 
 ### Introduction
 Prompt engineering plays an integral part in the success of any Gen AI system. The following article provides an overview of how **prompts** feature in the overall **AI landscape**.
