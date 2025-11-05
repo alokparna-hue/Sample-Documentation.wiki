@@ -17,22 +17,25 @@ This article explains how to **create good prompts** and substantiates the ideas
 ### Target audience
 This article is intended for users with **beginner and intermediate knowledge and experience** in Gen AI.
 
-## Prompt Engineering: How does it fit into the AI workflow?
-### What are Gen AI workflows?
+## Prompt Engineering: How to
+### How to create good prompts?
+
+
+## Prompt Engineering and Gen AI workflow: Example of good and bad prompting
 
 
 ## Prompt Engineering and Gen AI workflow: Conclusion
 
 ### **Final thoughts**
-Prompt engineering is closely interwoven with Gen AI and bridges the gap between humans and AI. It helps optimize the model's responses and trains it to better understand, process, respond to complex user requirements. 
+Prompting is an art in itself, made better with practice and iterations. While a well-written prompt often fetches correct results from any Gen AI model, too much information can also confuse the model. The key is to strike a balance and clarify the requirements beforehand. It is also important to understand which tool is meant for which purpose. 
 
 ### **Quiz yourself**
-**Q1.** **Which of the following is a key component of Gen AI workflow?**
-1) Prompt Engineering 
-2) Prompt Manufacturing 
-3) Prompt Deciphering
+**Q1.** **A good prompt includes:**
+1) Less information 
+2) Typos (because Gen AI is smart enough to figure that out)
+3) Context and examples
 
-**Q2.** **Prompt engineering can be best defined as:**
-1) Prompting to get a response from your laptop 
-2) Engineering that only engineers can do 
-3) Series of inputs to generate a response from a gen AI model
+**Q2.** **To confuse a gen AI model:**
+1) Ask anything without any context 
+2) Include relevant examples 
+3) Provide a format in which the response should be delivered
