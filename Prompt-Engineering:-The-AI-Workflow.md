@@ -36,16 +36,18 @@ Prompt engineering acts as a bridge between the Gen AI model and the user. The i
 | Internal processing| Guides the model's internal understanding and reasoning| "Add examples and use-case scenarios in your answer"|
 | Output evaluation| Allows the model to refine and regenerate the responses| "Your answer is too long. Make it concise and easy to understand"|
 
+## Prompt Engineering and Gen AI workflow: Conclusion
+
 ### **Final thoughts**
-Prompt engineering is closely interwoven with Gen AI. It helps optimize the model's responses and trains the model to better understand, process, respond to complex user requirements.
+Prompt engineering is closely interwoven with Gen AI and bridges the gap between humans and AI. It helps optimize the model's responses and trains it to better understand, process, respond to complex user requirements. 
 
 ### **Quiz yourself**
-Q1. **Which of the following is a key component of Gen AI workflow?**
+**Q1.** **Which of the following is a key component of Gen AI workflow?**
 1) Prompt Engineering 
 2) Prompt Manufacturing 
 3) Prompt Deciphering
 
-Q2. **Prompt engineering can be best defined as:**
+**Q2.** **Prompt engineering can be best defined as:**
 1) Prompting to get a response from your laptop 
 2) Engineering that only engineers can do 
 3) Series of inputs to generate a response from a gen AI model
