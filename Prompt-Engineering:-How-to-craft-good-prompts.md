@@ -3,19 +3,19 @@
 1. [Introduction](#introduction)
 2. [Purpose and scope](#purpose-and-scope)
 3. [Target audience](#target-audience)
-4. [What are gen AI workflows?](#what-are-gen-ai-workflows)
-5. [How does prompt engineering feature in Gen AI workflows?](#how-does-prompt-engineering-feature-in-gen-ai-workflow)
+4. [Prompt Engineering: How to craft good prompts](#how-craft-good-prompts)
+5. [Prompt Engineering: Examples of good and bad prompting](#prompt-engineering-examples-of-good-and-bad-prompting)
 6. [Final Thoughts](#final-thoughts)
 7. [Quiz yourself](#quiz-yourself)
 
 ### Introduction
-Prompt engineering plays an integral part in the success of any Gen AI system. The following article provides an overview of how **prompts** feature in the **AI workflow**.
+Well-written prompts help the gen AI models understand the requirements and produce accurate results within a few seconds. Scanty, irrelevant, or inaccurate inputs can confuse the model and lead to incorrect responses. 
 
 ### Purpose and scope
-This article aims to highlight the importance of prompts in **enhancing the performance of Gen AI** and covers the key aspects of AI workflows and prompt engineering.
+This article explains how to **create good prompts** and substantiates the ideas using relevant examples.
 
 ### Target audience
-This article is intended for users with **intermediate knowledge and experience** in Gen AI.
+This article is intended for users with ** beginner and intermediate knowledge and experience** in Gen AI.
 
 ## Prompt Engineering: How does it fit into the AI workflow?
 ### What are Gen AI workflows?
