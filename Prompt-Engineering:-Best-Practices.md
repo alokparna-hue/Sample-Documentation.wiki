@@ -3,7 +3,7 @@
 1. [Introduction](#introduction)
 2. [Purpose and scope](#purpose-and-scope)
 3. [Target audience](#target-audience)
-4. [Prompt engineering: Best practices](#best-practices)
+4. [Prompt engineering: Best practices](#prompt-engineering-best-practices)
 5. [Final thoughts](#final-thoughts)
 6. [Quiz yourself](#quiz-yourself)
 
@@ -30,7 +30,7 @@ This article is intended for users with **beginner and intermediate knowledge an
 To get the desired responses from any Gen AI model, its important to follow certain protocols while providing the input. Incorporating practices such as crafting clear inputs can help the model generate accurate and desired responses. 
 
 ### Quiz yourself
-**Question** **Which of the following is not a best practice while prompting?**
+**Which of the following is not a best practice while prompting?**
 1) Include ambiguity 
 2) Include examples 
 3) Include a specific type of output
