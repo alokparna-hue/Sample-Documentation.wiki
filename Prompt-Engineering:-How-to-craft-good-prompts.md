@@ -54,7 +54,7 @@ As opposed to this, a prompt with a context, examples, specific details such as 
 --- |
 | The prompt also specifies the format of the answer (a bullet list), which further helps in streamlining the response.|
 
-## Prompt Engineering and Gen AI workflow: Conclusion
+## Prompt Engineering and Prompts: Conclusion
 
 ### **Final thoughts**
 Prompting is an art in itself, made better with practice and iterations. While a well-written prompt often fetches correct results from any Gen AI model, too much information can also confuse the model. The key is to strike a balance and clarify the requirements beforehand. It is also important to understand which tool is meant for which purpose. 
