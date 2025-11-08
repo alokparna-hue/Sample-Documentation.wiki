@@ -18,6 +18,7 @@ This article is intended for users with **intermediate knowledge and experience*
 
 ## Prompt Engineering: Types of prompts
 **What are the types of prompts?**
+
 While prompt engineering can be done following various techniques, this article focuses on the two most relevant and effective techniques.
 
 **Perspective/role-based Prompting**
