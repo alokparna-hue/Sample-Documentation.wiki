@@ -27,6 +27,8 @@ This refers to the method of asking any Gen AI model to enact the role of any pa
 
 **A sample prompt**- Act as a historian specializing in South-Asian history and provide a critical analysis of the Indus Valley Civilization. Focus on the rise and decline of the civilization, the factors that were involved, and how modern historians should interpret this. Structure your response into- an introduction, analysis in three paragraphs, and a conclusion. The word limit is 500 words. Include further reading links as well.
 
+[Watch the demo here](https://github.com/123-Abcd-rgb/Sample-Documentation_Test/blob/main/Media_PE_2.mp4)
+
 **Chain-of-thought (CoT) Prompting**
 
 This refers to the method of guiding a Gen AI model by providing a step-by-step breakdown of the tasks to be performed. This provides a glimpse into the model's reasoning process and solves complex problems that involve mathematical calculations, logical reasoning, and so on.
@@ -36,10 +38,7 @@ This refers to the method of guiding a Gen AI model by providing a step-by-step 
 2. _Prompt 2:_ Now that Alice has 5 pencils, she decides to lend 3 to John. How many pens do John have now?
 3. _Prompt 3:_ Natasha gives the rest of her pencils to Alice. John gives 1 pen to Natasha. How many pens do Alice have now?
 
-<video width="640" height="360" controls>
-  <source src="https://github.com/123-Abcd-rgb/Sample-Documentation_Test/raw/main/assets/Media_PE_1.mp4" type="video/mp4">
-  Your browser does not support the video tag.
-</video>
+[Watch the demo here](https://github.com/123-Abcd-rgb/Sample-Documentation_Test/blob/main/Media_PE_1.mp4)
 
 ## Types of prompts: Conclusion
 
