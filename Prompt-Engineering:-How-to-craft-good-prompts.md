@@ -3,9 +3,9 @@
 1. [Introduction](#introduction)
 2. [Purpose and scope](#purpose-and-scope)
 3. [Target audience](#target-audience)
-4. [Prompt Engineering: How to craft good prompts](#how-craft-good-prompts)
-5. [Prompt Engineering: Examples of good and bad prompting](#prompt-engineering-examples-of-good-and-bad-prompting)
-6. [Final Thoughts](#final-thoughts)
+4. [Prompt engineering: How to craft good prompts](#how-craft-good-prompts)
+5. [Prompt engineering: Examples of good and bad prompting](#prompt-engineering-examples-of-good-and-bad-prompting)
+6. [Final thoughts](#final-thoughts)
 7. [Quiz yourself](#quiz-yourself)
 
 ### Introduction
@@ -17,7 +17,7 @@ This article explains how to **create good prompts** and substantiates the ideas
 ### Target audience
 This article is intended for users with **beginner and intermediate knowledge and experience** in Gen AI.
 
-## Prompt Engineering: Prompts
+## Prompt engineering: Prompts
 ### How to create good prompts?
 Before creating any prompt:
 * Understand the context and why the desired output is needed
@@ -33,7 +33,7 @@ A good prompt consists of:
 * Examples: Prompts substantiated with examples lead to better responses.
 _Prompts with examples guide the model to provide responses according to the provided example_
 
-## Prompt Engineering and Gen AI workflow: Examples of good and bad prompting
+## Prompt engineering: Examples of good and bad prompting
 A scanty prompt such as the following
 
 "Give me a list of vegetarian restaurants in Bengaluru."
@@ -54,7 +54,7 @@ As opposed to this, a prompt with a context, examples, specific details such as 
 --- |
 | The prompt also specifies the format of the answer (a bullet list), which further helps in streamlining the response.|
 
-## Prompt Engineering and Prompts: Conclusion
+## Prompt engineering and prompts: Conclusion
 
 ### **Final thoughts**
 Prompting is an art in itself, made better with practice and iterations. While a well-written prompt often fetches correct results from any Gen AI model, too much information can also confuse the model. The key is to strike a balance and clarify the requirements beforehand. It is also important to understand which tool is meant for which purpose. 
