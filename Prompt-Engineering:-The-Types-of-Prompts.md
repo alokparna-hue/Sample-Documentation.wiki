@@ -36,6 +36,11 @@ This refers to the method of guiding a Gen AI model by providing a step-by-step 
 2. _Prompt 2:_ Now that Alice has 5 pencils, she decides to lend 3 to John. How many pens do John have now?
 3. _Prompt 3:_ Natasha gives the rest of her pencils to Alice. John gives 1 pen to Natasha. How many pens do Alice have now?
 
+<video width="640" height="360" controls>
+  <source src="https://github.com/123-Abcd-rgb/Sample-Documentation_Test/raw/main/assets/Media_PE_1.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+
 ## Types of prompts: Conclusion
 
 ### **Final thoughts**
