@@ -1,1 +1,1 @@
-Welcome to a world that turns everything interesting!
+Welcome to a documentation world that turns everything interesting!
