@@ -3,8 +3,8 @@
 1. [Introduction](#introduction)
 2. [Purpose and scope](#purpose-and-scope)
 3. [Target audience](#target-audience)
-4. [What are the types of prompts?](#what-are-the-types-of-prompts)
-5. [Final Thoughts](#final-thoughts)
+4. [What are the types of prompts?](#what-are-the-types-of-prompts?)
+5. [Final thoughts](#final-thoughts)
 6. [Quiz yourself](#quiz-yourself)
 
 ### Introduction
