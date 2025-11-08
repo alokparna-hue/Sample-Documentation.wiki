@@ -17,7 +17,7 @@ This article explains how to **create good prompts** and substantiates the ideas
 ### Target audience
 This article is intended for users with **beginner and intermediate knowledge and experience** in Gen AI.
 
-## Prompt Engineering: How to
+## Prompt Engineering: Prompts
 ### How to create good prompts?
 Before creating any prompt:
 * Understand the context and why the desired output is needed
@@ -33,8 +33,26 @@ A good prompt consists of:
 * Examples: Prompts substantiated with examples lead to better responses.
 _Prompts with examples guide the model to provide responses according to the provided example_
 
-## Prompt Engineering and Gen AI workflow: Example of good and bad prompting
+## Prompt Engineering and Gen AI workflow: Examples of good and bad prompting
+A scanty prompt such as the following
 
+"Give me a list of vegetarian restaurants in Bengaluru."
+
+Leads to a response that is generic, vast and not attuned to the actual needs:
+
+<img width="250" height="500" alt="PE image" src="https://github.com/123-Abcd-rgb/Sample-Documentation_Test/blob/main/PE_image%201.png"/>
+
+(_Image representing a scanty prompt and the model's response to it_)
+
+As opposed to this, a prompt with a context, examples, specific details such as area, type of cuisine or budgetary restrictions lead to a more streamlined response.
+
+<img width="250" height="500" alt="PE image" src="https://github.com/123-Abcd-rgb/Sample-Documentation_Test/blob/main/PE_image%202.png"/>
+
+(_Image representing a detailed prompt and the model's response to it_)
+
+| **Note**| 
+--- |
+| The prompt also specifies the format of the answer (a bullet list), which further helps in streamlining the response.|
 
 ## Prompt Engineering and Gen AI workflow: Conclusion
 
