@@ -16,8 +16,13 @@ This article aims to provide a glimpse of the possible prompt engineering use ca
 ### Target audience
 This article is intended for users with **beginner and intermediate knowledge and experience** in Gen AI.
 
-## Prompt Engineering: Use case 1
-**What are the types of prompts?**
+## Prompt Engineering: use case 1
+**Customer Support Chatbots**
+Business scenario: XYZ Bank wants to reduce customer tickets and improve the overall customer support system. The newly launched banking app has helped customers perform routine tasks; however, the app's existing chatbot fails to provide any contextual answer and often resorts to generic answers to each customer query.
+
+Solution: enhance customer support by integrating a Gen AI-based chatbot in its mobile app. 
+
+Role of prompt engineers:
 
 
 
