@@ -31,11 +31,11 @@ Reiterate and modify the prompts to further train the model for streamlined resp
 
 **Content creation**
 
-Business scenario: ABC Enterprises, a small-sized apparel brand, has recently launched a new range of apparels. However, it's facing challenges in the promotion of the new products. Either the existing customers aren't aware of the new launches, or the marketing content doesn't resonate with the customers. 
+**Business scenario:** ABC Enterprises, a small-sized apparel brand, has recently launched a new range of apparels. However, it's facing challenges in the promotion of the new products. Either the existing customers aren't aware of the new launches, or the marketing content doesn't resonate with the customers. 
 
-Solution: Improve product reach by leveraging Gen AI's capability of marketing content generation. Gen AI models can create promotional content, draft newsletters, develop targeted emails for specific groups of customers, create brochures and so on.
+**Solution:** Improve product reach by leveraging Gen AI's capability of marketing content generation. Gen AI models can create promotional content, draft newsletters, develop targeted emails for specific groups of customers, create brochures and so on.
 
-Role of prompt engineers:
+**Role of prompt engineers:**
 Create prompts that:
 Include details of the new apparels, include specifics and images.
 Provide examples of existing customer needs and purchase patterns.
