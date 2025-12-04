@@ -18,6 +18,7 @@ This article is intended for users with **intermediate knowledge and experience*
 
 ## Prompt Engineering: use case 1
 **Customer Support Chatbots**
+
 Business scenario: XYZ Bank wants to reduce customer tickets and improve the overall customer support system. The newly launched banking app has helped customers perform routine tasks; however, the app's existing chatbot fails to provide any contextual answers and often resorts to generic answers to each customer query.
 
 Solution: Enhance customer service by integrating a Gen AI-based chatbot in its mobile app. 
@@ -29,6 +30,7 @@ Assess the response for accuracy and relevancy
 Reiterate and modify the prompts to further train the model for streamlined responses
 
 **Content creation**
+
 Business scenario: ABC Enterprises, a small-sized apparel brand, has recently launched a new range of apparels. However, it's facing challenges in the promotion of the new products. Either the existing customers aren't aware of the new launches, or the marketing content doesn't resonate with the customers. 
 
 Solution: Improve product reach by leveraging Gen AI's capability of marketing content generation. Gen AI models can create promotional content, draft newsletters, develop targeted emails for specific groups of customers, create brochures and so on.
