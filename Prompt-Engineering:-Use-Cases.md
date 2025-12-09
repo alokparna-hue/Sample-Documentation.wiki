@@ -42,6 +42,19 @@ Provide examples of existing customer needs and purchase patterns.
 Specify the output type and format.
 Reiterate and recreate the prompts to generate better responses.
 
+****
+
+**Business scenario:** ABC Enterprises, a small-sized apparel brand, has recently launched a new range of apparels. However, it's facing challenges in the promotion of the new products. Either the existing customers aren't aware of the new launches, or the marketing content doesn't resonate with the customers. 
+
+**Solution:** Improve product reach by leveraging Gen AI's capability of marketing content generation. Gen AI models can create promotional content, draft newsletters, develop targeted emails for specific groups of customers, create brochures and so on.
+
+**Role of prompt engineers:**
+Create prompts that:
+Include details of the new apparels, include specifics and images.
+Provide examples of existing customer needs and purchase patterns.
+Specify the output type and format.
+Reiterate and recreate the prompts to generate better responses.
+
 ### **Quiz yourself**
 **Q1.** **Which of the following prompting techniques involve step-by-step instructions?**
 1) One-shot prompting 
