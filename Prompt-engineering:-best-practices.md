@@ -3,7 +3,7 @@
 1. [Introduction](#introduction)
 2. [Purpose and scope](#purpose-and-scope)
 3. [Target audience](#target-audience)
-4. [Prompt engineering: Best practices](#prompt-engineering-best-practices)
+4. [Prompt engineering: best practices](#prompt-engineering-best-practices)
 5. [Final thoughts](#final-thoughts)
 6. [Quiz yourself](#quiz-yourself)
 
@@ -16,7 +16,7 @@ This article highlights some best practices and substantiates the points using r
 ### Target audience
 This article is intended for users with **beginner and intermediate knowledge and experience** in Gen AI.
 
-## Prompt Engineering: Best practices
+## Prompt engineering: best practices
 
 | **Clarity and purpose**| **Context and Constraints**| **Examples**| **Ambiguity**| **Prompting technique**| **Test and refine**|
 --- | --- | --- | --- | --- | --- |
