@@ -42,7 +42,7 @@ Create prompts that:
 **Specify** the output type and format.
 **Reiterate** and **recreate** the prompts to generate better responses.
 
-### **Further Reading**
+### **Further reading**
 To know more on how enterprises across the world are using prompt engineering, click the below link:
 https://merge.rocks/blog/top-10-prompt-engineering-use-cases-for-business
 
