@@ -7,10 +7,10 @@
 5. [Quiz yourself](#quiz-yourself)
 
 ### Introduction
-Prompt engineering is a useful and prominent practice now. Prompting helps generate the desired responses in the form of text, images, videos or audios. This article discusses two use cases of prompt engineering.
+Prompt engineering is a useful and prominent practice now. Prompting helps generate the desired responses in the form of text, images, videos or audios. This article discusses 2 use cases of prompt engineering.
 
 ### Purpose and scope
-This article aims to provide a glimpse of the possible prompt engineering use cases and covers 3 business scenarios.
+This article aims to provide a glimpse of the possible prompt engineering use cases and covers 2 business scenarios.
 
 ### Target audience
 This article is intended for users with **intermediate knowledge and experience** in Gen AI.
