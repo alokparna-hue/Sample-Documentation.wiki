@@ -8,7 +8,7 @@
 6. [Quiz yourself](#quiz-yourself)
 
 ### Introduction
-Prompt engineering is a useful and prominent practice now. Prompting helps generate the desired responses in the form of text, images, videos or audios. This article discusses some of the use cases of prompt engineering.
+Prompt engineering is a useful and prominent practice now. Prompting helps generate the desired responses in the form of text, images, videos or audios. This article discusses two use cases of prompt engineering.
 
 ### Purpose and scope
 This article aims to provide a glimpse of the possible prompt engineering use cases and covers 3 business scenarios.
@@ -44,24 +44,11 @@ Reiterate and recreate the prompts to generate better responses.
 
 ****
 
-**Business scenario:** ABC Enterprises, a small-sized apparel brand, has recently launched a new range of apparels. However, it's facing challenges in the promotion of the new products. Either the existing customers aren't aware of the new launches, or the marketing content doesn't resonate with the customers. 
-
-**Solution:** Improve product reach by leveraging Gen AI's capability of marketing content generation. Gen AI models can create promotional content, draft newsletters, develop targeted emails for specific groups of customers, create brochures and so on.
-
-**Role of prompt engineers:**
-Create prompts that:
-Include details of the new apparels, include specifics and images.
-Provide examples of existing customer needs and purchase patterns.
-Specify the output type and format.
-Reiterate and recreate the prompts to generate better responses.
-
 ### **Quiz yourself**
-**Q1.** **Which of the following prompting techniques involve step-by-step instructions?**
-1) One-shot prompting 
-2) Two-shot prompting 
-3) Chain-of-thought (CoT) prompting
+**Q1.** **Prompt Engineers are irrelevant as Gen AI can generate content all on its own.**
+1) True 
+2) False
 
-**Q2.** **"Act like a mathematician and analyse the following problem statement". What type of prompting is this?:**
-1) One-shot prompting 
-2) Perspective prompting 
-3) Chain-of-thought (CoT) prompting
+**Q2.** **Crafting context-specific prompts confuses the Gen AI model:**
+1) True
+2) False
