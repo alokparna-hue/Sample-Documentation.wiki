@@ -4,7 +4,8 @@
 2. [Purpose and scope](#purpose-and-scope)
 3. [Target audience](#target-audience)
 4. [Prompt engineering: use cases](#prompt-engineering-use-cases)
-5. [Quiz yourself](#quiz-yourself)
+5. [Further reading](#further-reading)
+6. [Quiz yourself](#quiz-yourself)
 
 ### Introduction
 Prompt engineering is a useful and prominent practice now. Prompting helps generate the desired responses in the form of text, images, videos or audios. This article discusses 2 possible use cases of prompt engineering.
@@ -16,7 +17,7 @@ This article aims to provide a glimpse of the possible prompt engineering use ca
 This article is intended for users with **intermediate knowledge and experience** in Gen AI.
 
 ## Prompt Engineering: use cases
-**Customer support chatbots**
+**Customer support chatbots (Use case 1)**
 
 **Business scenario:** XYZ Bank wants to reduce customer tickets and improve the overall customer support system. The newly launched banking app has helped customers perform routine tasks; however, the app's existing chatbot fails to provide any contextual answers and often resorts to generic answers to each customer query.
 
@@ -28,7 +29,7 @@ Role of prompt engineers:
 * **Assess** the responses for accuracy and relevancy
 * **Reiterate** and **modify** the prompts to further train the model for responses that answers specific user queries
 
-**Content creation**
+**Content creation (Use case 2)**
 
 **Business scenario:** ABC Enterprises, a small-sized apparel brand, has recently launched a new range of apparels. However, it's facing challenges in the promotion of the new products. Either the existing customers aren't aware of the new launches, or the marketing content doesn't resonate with the customers. 
 
@@ -40,6 +41,10 @@ Create prompts that:
 **Provide** examples of existing customer needs and consumption patterns.
 **Specify** the output type and format.
 **Reiterate** and **recreate** the prompts to generate better responses.
+
+### **Further Reading**
+To know more on how enterprises across the world are using prompt engineering, click the below link:
+https://merge.rocks/blog/top-10-prompt-engineering-use-cases-for-business
 
 ### **Quiz yourself**
 **Q1.** **Prompt Engineers are irrelevant as Gen AI can generate content all on its own.**
