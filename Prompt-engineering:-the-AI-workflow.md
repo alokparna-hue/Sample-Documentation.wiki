@@ -5,7 +5,7 @@
 3. [Target audience](#target-audience)
 4. [What are gen AI workflows?](#what-are-gen-ai-workflows)
 5. [How does prompt engineering feature in Gen AI workflows?](#how-does-prompt-engineering-feature-in-gen-ai-workflow)
-6. [Final Thoughts](#final-thoughts)
+6. [Final thoughts](#final-thoughts)
 7. [Quiz yourself](#quiz-yourself)
 
 ### Introduction
@@ -17,7 +17,7 @@ This article aims to highlight the importance of prompts in **enhancing the perf
 ### Target audience
 This article is intended for users with **intermediate knowledge and experience** in Gen AI.
 
-## Prompt Engineering: How does it fit into the AI workflow?
+## Prompt engineering: How does it fit into the AI workflow?
 ### What are Gen AI workflows?
 This refers to the overall process of creating, customizing, and deploying AI models that can generate new content in the form of text, images, audio, or video. These workflows help the models deliver accurate, unambiguous, and contextually relevant responses.
 Key workflow components are:
@@ -36,7 +36,7 @@ Prompt engineering acts as a bridge between the Gen AI model and the user. The i
 | Internal processing| Guides the model's internal understanding and reasoning| "Add examples and use-case scenarios in your answer"|
 | Output evaluation| Allows the model to refine and regenerate the responses| "Your answer is too long. Make it concise and easy to understand"|
 
-## Prompt Engineering and Gen AI workflow: Conclusion
+## Prompt engineering and Gen AI workflow: conclusion
 
 ### **Final thoughts**
 Prompt engineering is closely interwoven with Gen AI and bridges the gap between humans and AI. It helps optimize the model's responses and trains it to better understand, process, respond to complex user requirements. 
