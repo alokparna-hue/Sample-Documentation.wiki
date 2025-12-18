@@ -3,7 +3,7 @@
 1. [Introduction](#introduction)
 2. [Purpose and scope](#purpose-and-scope)
 3. [Target audience](#target-audience)
-4. [Prompt engineering: use case 1](#prompt-engineering-use-case-1)
+4. [Prompt engineering: use cases](#prompt-engineering-use-cases)
 5. [Final thoughts](#final-thoughts)
 6. [Quiz yourself](#quiz-yourself)
 
@@ -16,7 +16,7 @@ This article aims to provide a glimpse of the possible prompt engineering use ca
 ### Target audience
 This article is intended for users with **intermediate knowledge and experience** in Gen AI.
 
-## Prompt Engineering: use case 1
+## Prompt Engineering: use cases
 **Customer support chatbots**
 
 Business scenario: XYZ Bank wants to reduce customer tickets and improve the overall customer support system. The newly launched banking app has helped customers perform routine tasks; however, the app's existing chatbot fails to provide any contextual answers and often resorts to generic answers to each customer query.
