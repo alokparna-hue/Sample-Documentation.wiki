@@ -4,8 +4,7 @@
 2. [Purpose and scope](#purpose-and-scope)
 3. [Target audience](#target-audience)
 4. [Prompt engineering: use cases](#prompt-engineering-use-cases)
-5. [Final thoughts](#final-thoughts)
-6. [Quiz yourself](#quiz-yourself)
+5. [Quiz yourself](#quiz-yourself)
 
 ### Introduction
 Prompt engineering is a useful and prominent practice now. Prompting helps generate the desired responses in the form of text, images, videos or audios. This article discusses two use cases of prompt engineering.
