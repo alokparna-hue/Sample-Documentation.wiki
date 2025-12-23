@@ -40,8 +40,7 @@ The empathy map is ready for your analysis and review. You can share this with t
 
 ### References
 For further readings on empathy maps, refer to the following.
-www.example1.com
-www.example.com
+[Miro's definition of empathy maps](https://miro.com/research-and-design/what-is-an-empathy-map/)
 
 
 _Want to read up on prompt engineering? Check [this](https://github.com/123-Abcd-rgb/Sample-Documentation_Test/wiki/Prompt-Engineering:-The-Basics,-Types-and-Examples) link._
