@@ -24,7 +24,7 @@ This article is intended for users with **beginner and intermediate knowledge an
 
 ### Best practices explained with examples
 
-## Prompt Engineering: Conclusion
+## Prompt Engineering: conclusion
 
 ### Final thoughts
 To get the desired responses from any Gen AI model, its important to follow certain protocols while providing the input. Incorporating practices such as crafting clear inputs can help the model generate accurate and desired responses. 
