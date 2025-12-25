@@ -40,7 +40,7 @@ This article is intended for users with **beginner and intermediate knowledge an
 
 | **Test and refine**|
 --- |
-|Test the model's **response **and refine the prompts for **better **responses. **Sample prompt:** "_Describe one of the Thai dishes mentioned above and include detailed recipe._" |
+|Test the model's **response ** and refine the prompts for **better ** responses. **Sample prompt:** "_Describe one of the Thai dishes mentioned above and include detailed recipe._" |
 
 ## Prompt Engineering: conclusion
 
