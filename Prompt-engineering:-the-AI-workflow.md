@@ -19,7 +19,7 @@ This article is intended for users with **intermediate knowledge and experience*
 
 ## Prompt engineering: How does it fit into the AI workflow?
 ### What are Gen AI workflows?
-This refers to the overall process of creating, customizing, and deploying AI models that can generate new content in the form of text, images, audio, or video. These workflows help the models deliver accurate, unambiguous, and contextually relevant responses.
+This refers to the overall process of **creating**, **customizing**, and **deploying **AI models that can generate new content in the form of text, images, audio, or video. These workflows help the models deliver accurate, unambiguous, and contextually relevant responses.
 Key workflow components are:
 
 | **Data Collection**| **Model Training**| **Model Deployment**| **Prompt Engineering**| **Response Generation**| **Response evaluation/prompt refinements**|
@@ -28,7 +28,7 @@ Key workflow components are:
 
 ### How does prompt engineering feature in Gen AI workflow?
 
-Prompt engineering acts as a bridge between the Gen AI model and the user. The inputs or instructions provided by users guides the model to understand and produce the relevant output. The table below provides a snapshot of the key influence point.
+Prompt engineering acts as a **bridge **between the gen AI model and the user. The inputs or instructions provided by users **guides **the model to understand and produce the relevant output. The table below provides a snapshot of the key influence point.
 
 | **Stage**| **Role of Prompt Engineering**| **Example**|
 --- | --- | --- | 
@@ -39,7 +39,7 @@ Prompt engineering acts as a bridge between the Gen AI model and the user. The i
 ## Prompt engineering and Gen AI workflow: conclusion
 
 ### **Final thoughts**
-Prompt engineering is closely interwoven with Gen AI and bridges the gap between humans and AI. It helps optimize the model's responses and trains it to better understand, process, respond to complex user requirements. 
+Prompt engineering is closely interwoven with gen AI and bridges the gap between **humans and AI**. It helps **optimize **the model's responses and trains it to better understand, process, respond to complex user requirements. 
 
 ### **Quiz yourself**
 **Q1.** **Which of the following is a key component of Gen AI workflow?**
