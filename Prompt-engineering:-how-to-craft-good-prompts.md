@@ -9,7 +9,7 @@
 7. [Quiz yourself](#quiz-yourself)
 
 ### Introduction
-**Well-written prompts **help the gen AI models understand the requirements and produce **accurate results** within a few seconds. Scanty, irrelevant, or inaccurate inputs can confuse the model and lead to incorrect responses. 
+**Well-written prompts** help the gen AI models understand the requirements and produce **accurate results** within a few seconds. Scanty, irrelevant, or inaccurate inputs can confuse the model and lead to incorrect responses. 
 
 ### Purpose and scope
 This article explains how to **create good prompts** and substantiates the ideas using relevant examples.
@@ -21,14 +21,14 @@ This article is intended for users with **beginner and intermediate knowledge an
 ### How to create good prompts?
 Before creating any prompt:
 * Understand **the context** and why the desired output is needed
-* Prepare **examples **to provide to the gen AI model if the ask is complicated
-* Finalize the **type **of output (text, image, video, audio, and so on)
-* Understand that **reiteration **of the prompts might be needed to refine the response
+* Prepare **examples** to provide to the gen AI model if the ask is complicated
+* Finalize the **type** of output (text, image, video, audio, and so on)
+* Understand that **reiteration** of the prompts might be needed to refine the response
 
 A good prompt consists of:
-* **Specific details: **Unambiguous prompts lead to specific responses.
+* **Specific details:** Unambiguous prompts lead to specific responses.
 * **The context:** The what, why and how of the prompt.
-* **Simple instructions: **The easier the prompt language and instructions, the clearer the output.
+* **Simple instructions:** The easier the prompt language and instructions, the clearer the output.
 * **Clarity of thought:** The more direct the prompt is, the better the output is.
 * **Examples:** Prompts substantiated with examples lead to better responses.
 _Prompts with examples guide the model to provide responses according to the provided example_
