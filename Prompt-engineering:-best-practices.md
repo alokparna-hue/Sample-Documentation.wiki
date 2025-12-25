@@ -20,7 +20,8 @@ This article is intended for users with **beginner and intermediate knowledge an
 
 | **Clarity and purpose**| **Context and Constraints**| **Examples**| **Ambiguity**| **Prompting technique**| **Test and refine**|
 --- | --- | --- | --- | --- | --- |
-| Craft clear, concise, and specific prompts for a tailored response. **Sample prompt:** "List three authentic Italian pasta dishes that are vegetarian, describe their key ingredients, and explain how they differ from each other in flavour and preparation." | Include the context and add limitations (such as word or paragraph limit, as applicable)| Include relevant examples to guide the model's response| Avoid ambiguous or inappropriate language/terminology or the model might get confused| Choose an appropriate prompting method (such as perspective prompting) to generate an in-depth response| Test the model's response and refine the prompts for better responses|
+| Craft clear, concise, and specific prompts for a tailored response. 
+**Sample prompt:** "List three authentic Italian pasta dishes that are vegetarian, describe their key ingredients, and explain how they differ from each other in flavour and preparation." | Include the context and add limitations (such as word or paragraph limit, as applicable)| Include relevant examples to guide the model's response| Avoid ambiguous or inappropriate language/terminology or the model might get confused| Choose an appropriate prompting method (such as perspective prompting) to generate an in-depth response| Test the model's response and refine the prompts for better responses|
 
 ## Prompt Engineering: conclusion
 
