@@ -69,3 +69,5 @@ Prompting is an art in itself, made better with **practice** and **iterations**.
 1) Ask anything without any context 
 2) Include relevant examples 
 3) Provide a format in which the response should be delivered
+
+_Click [here](https://github.com/alokparna-hue/Sample-Documentation/wiki/Prompt-engineering:-best-practices) to know about prompt engineering best practices._
