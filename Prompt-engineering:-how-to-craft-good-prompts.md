@@ -3,7 +3,7 @@
 1. [Introduction](#introduction)
 2. [Purpose and scope](#purpose-and-scope)
 3. [Target audience](#target-audience)
-4. [Prompt engineering: how to craft good prompts](#how-craft-good-prompts)
+4. [Prompt engineering: how to craft good prompts](#how-to-craft-good-prompts)
 5. [Prompt engineering: examples of good and bad prompting](#prompt-engineering-examples-of-good-and-bad-prompting)
 6. [Final thoughts](#final-thoughts)
 7. [Quiz yourself](#quiz-yourself)
