@@ -17,7 +17,7 @@ This article explains how to **create good prompts** and substantiates the ideas
 ### Target audience
 This article is intended for users with **beginner and intermediate knowledge and experience** in Gen AI.
 
-## Prompt engineering: how to create good prompts
+## Prompt engineering: how to craft good prompts
 
 Before creating any prompt:
 * Understand **the context** and why the desired output is needed
