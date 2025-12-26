@@ -58,3 +58,4 @@ To get the desired responses from any Gen AI model, its important to follow cert
 2) False
 
 
+_Click here to know how to craft good prompts_
