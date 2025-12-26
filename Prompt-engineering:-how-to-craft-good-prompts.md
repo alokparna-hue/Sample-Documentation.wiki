@@ -17,8 +17,8 @@ This article explains how to **create good prompts** and substantiates the ideas
 ### Target audience
 This article is intended for users with **beginner and intermediate knowledge and experience** in Gen AI.
 
-## Prompt engineering: prompts
-### How to create good prompts?
+## Prompt engineering: how to create good prompts
+
 Before creating any prompt:
 * Understand **the context** and why the desired output is needed
 * Prepare **examples** to provide to the gen AI model if the ask is complicated
@@ -57,7 +57,7 @@ As opposed to this, a prompt with a context, examples, specific details such as 
 ## Prompt engineering and prompts: conclusion
 
 ### **Final thoughts**
-Prompting is an art in itself, made better with **practice **and **iterations**. While a well-written prompt often fetches correct results from any Gen AI model, too much information can also confuse the model. The key is to strike a balance and clarify the requirements beforehand. It is equally important to understand which tool is meant for which purpose. 
+Prompting is an art in itself, made better with **practice** and **iterations**. While a well-written prompt often fetches correct results from any Gen AI model, too much information can also confuse the model. The key is to strike a balance and clarify the requirements beforehand. It is equally important to understand which tool is meant for which purpose. 
 
 ### **Quiz yourself**
 **Q1.** **A good prompt includes:**
