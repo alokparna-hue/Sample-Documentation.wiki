@@ -51,3 +51,7 @@ Prompt engineering is closely interwoven with gen AI and bridges the gap between
 1) Prompting to get a response from your laptop 
 2) Engineering that only engineers can do 
 3) Series of inputs to generate a response from a gen AI model
+
+_Click [here](https://github.com/alokparna-hue/Sample-Documentation/wiki/Prompt-engineering:-best-practices) to know about prompt engineering best practices._
+
+_Click [here](https://github.com/alokparna-hue/Sample-Documentation/wiki/Prompt-engineering:-how-to-craft-good-prompts) to know how to craft good prompts._
