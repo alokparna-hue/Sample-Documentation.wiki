@@ -58,4 +58,4 @@ To get the desired responses from any Gen AI model, its important to follow cert
 2) False
 
 
-_Click here to know how to craft good prompts_
+_Click [here](https://github.com/alokparna-hue/Sample-Documentation/wiki/Prompt-engineering:-how-to-craft-good-prompts)to know how to craft good prompts_
