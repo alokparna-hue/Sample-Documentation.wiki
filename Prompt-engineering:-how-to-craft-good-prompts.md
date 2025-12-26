@@ -71,3 +71,5 @@ Prompting is an art in itself, made better with **practice** and **iterations**.
 3) Provide a format in which the response should be delivered
 
 _Click [here](https://github.com/alokparna-hue/Sample-Documentation/wiki/Prompt-engineering:-best-practices) to know about prompt engineering best practices._
+
+_Click [here](https://github.com/alokparna-hue/Sample-Documentation/wiki/Prompt-engineering:-the-AI-workflow) to know about AI workflow._
