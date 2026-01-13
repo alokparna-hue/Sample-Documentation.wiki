@@ -1,1 +1,13 @@
 This is a sample text to test AsciiDoc.
+
+Sample table
+
+|===
+| Component | Description
+
+| API
+| Handles requests
+
+| DB
+| Stores data
+|===
