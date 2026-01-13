@@ -3,11 +3,20 @@ This is a sample text to test AsciiDoc.
 Sample table
 
 |===
-| Component | Description
+| Component | Description | Example | Use case
 
 | API
 | Handles requests
+| An API request to add a new user
+| A shopping app registers a new user
 
 | DB
-| Stores data
+| Stores data (database)
+| A banking database that stores data of the customers
+| XYZ bank and its database
+
+| KB
+| Stores knowledge resources (knowledge base)
+| A help center webpage that contains documents on various services
+| ABC tech's digital help center
 |===
