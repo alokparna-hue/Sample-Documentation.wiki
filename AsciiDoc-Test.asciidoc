@@ -23,4 +23,4 @@ Sample table
 
 Sample text to check *AsciiDoc.*
 
-image::https://github.com/alokparna-hue/Sample-Documentation/blob/main/Image%201%20(2).png[width=20%]
+image::https://github.com/alokparna-hue/Sample-Documentation/blob/main/Image%201%20(2).png[width=10%]
