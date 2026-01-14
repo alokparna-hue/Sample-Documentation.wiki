@@ -21,6 +21,7 @@ Sample table
 | ABC tech's digital help center
 |===
 
-Sample text to check *AsciiDoc.*
+. Sample text to check *AsciiDoc.*
 
 image::https://github.com/alokparna-hue/Sample-Documentation/blob/main/Image%201%20(2).png[width=10%]
+
