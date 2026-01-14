@@ -20,3 +20,7 @@ Sample table
 | A help center webpage that contains documents on various services
 | ABC tech's digital help center
 |===
+
+Sample text to check *AsciiDoc.*
+
+image::https://github.com/alokparna-hue/Sample-Documentation/blob/main/Image%201%20(2).png[width=20%]
