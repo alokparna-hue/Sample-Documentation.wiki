@@ -32,7 +32,7 @@ This article is intended for users with **beginner and intermediate knowledge an
 
 | **Ambiguity**|
 --- |
-|**Avoid ****ambiguous **or **inappropriate **language/terminology **Sample prompt:** "_Provide a step-by-step recipe for a traditional Mexican dish, enchiladas verdes. Include exact ingredient measurements, cooking times, and serving suggestions. Keep the instructions clear and easy to follow for someone cooking at home._" |
+|Avoid **ambiguous** or **inappropriate** language/terminology **Sample prompt:** "_Provide a step-by-step recipe for a traditional Mexican dish, enchiladas verdes. Include exact ingredient measurements, cooking times, and serving suggestions. Keep the instructions clear and easy to follow for someone cooking at home._" |
 
 | **Prompting technique**|
 --- |
@@ -40,7 +40,7 @@ This article is intended for users with **beginner and intermediate knowledge an
 
 | **Test and refine**|
 --- |
-|Test the model's **response ** and refine the prompts for **better ** responses. **Sample prompt:** "_Describe one of the Thai dishes mentioned above and include detailed recipe._" |
+|Test the model's **response** and refine the prompts for **better** responses. **Sample prompt:** "_Describe one of the Thai dishes mentioned above and include detailed recipe._" |
 
 ## Prompt Engineering: conclusion
 
@@ -53,7 +53,7 @@ To get the desired responses from any Gen AI model, its important to follow cert
 2) Include examples 
 3) Include a specific type of output
 
-**2.** **Including ambiguous prompts help the model challenge itself and provide accurate answers.**
+**2.** **Including ambiguous prompts help the model challenge itself and provide better answers.**
 1) True 
 2) False
 
