@@ -20,7 +20,7 @@ This article is intended for users with **beginner and intermediate knowledge an
 
 | **Clarity and purpose**| 
 --- |
-|Craft **clear**, **concise**, and **specific **prompts for a tailored response. **Sample prompt:** "_List three authentic Italian pasta dishes that are vegetarian, describe their key ingredients, and explain how they differ from each other in flavour and preparation._" |
+|Craft **clear**, **concise**, and **specific** prompts for a tailored response. **Sample prompt:** "_List three authentic Italian pasta dishes that are vegetarian, describe their key ingredients, and explain how they differ from each other in flavour and preparation._" |
 
 | **Context and constraints**|
 --- |
