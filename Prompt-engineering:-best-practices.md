@@ -24,7 +24,7 @@ This article is intended for users with **beginner and intermediate knowledge an
 
 | **Context and constraints**|
 --- |
-|Include the **context **and add **limitations **(such as word or paragraph limit). **Sample prompt:** "_You are a food blogger writing for an audience of busy professionals who want quick, healthy meals. In one paragraph (no more than 120 words), describe a traditional Japanese dish that is both nutritious and easy to prepare. Focus on its key ingredients, preparation method, and why it suits a fast-paced lifestyle._" |
+|Include the **context** and add **limitations** (such as word or paragraph limit). **Sample prompt:** "_You are a food blogger writing for an audience of busy professionals who want quick, healthy meals. In one paragraph (no more than 120 words), describe a traditional Japanese dish that is both nutritious and easy to prepare. Focus on its key ingredients, preparation method, and why it suits a fast-paced lifestyle._" |
 
 | **Examples**|
 --- |
